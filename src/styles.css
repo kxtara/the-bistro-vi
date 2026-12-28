@@ -201,6 +201,8 @@ footer { background: var(--background); }
 .footer-brand > span { display: block; font: italic 14px var(--font-serif); color: var(--muted-foreground); margin-top: 10px; }
 .footer-links { display: grid; gap: 13px; margin-left: auto; font-size: 10px; }
 .footer-links a { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+.footer-social { display: flex; align-items: center; gap: 17px; }
+.footer-social a { justify-content: flex-start; gap: 7px; }
 .footer-bottom { border-top: 1px solid var(--border); padding-block: 20px; display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted-foreground); font-size: 8px; }
 .footer-bottom > span:last-child { display: flex; align-items: center; gap: 7px; font-size: 7px; letter-spacing: 1.4px; }
 .gallery-dialog { max-width: 760px; width: calc(100% - 32px); border-radius: 12px; }
