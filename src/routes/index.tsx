@@ -77,12 +77,10 @@ function Bistro() {
       "Gathering details:",
       `${formData.get("message") ?? ""}`,
     ].join("\n");
-    const query = new URLSearchParams({
-      subject: "Gathering inquiry — The Bistro VI",
-      body,
-    });
+    const subject = encodeURIComponent("Gathering inquiry - The Bistro VI");
+    const encodedBody = encodeURIComponent(body);
 
-    window.location.href = `mailto:eat@thebistrovi.com?${query.toString()}`;
+    window.location.href = `mailto:eat@thebistrovi.com?subject=${subject}&body=${encodedBody}`;
   }
   return <>
     <a href="#main" className="skip-link">Skip to content</a>
