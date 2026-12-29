@@ -82,9 +82,7 @@ function Bistro() {
       body,
     });
 
-    // window.location.href = `mailto:eat@thebistrovi.com?${query.toString()}`;
-    window.location.href = `mailto:hello@kiarahoheb.com?${query.toString()}`;
-    
+    window.location.href = `mailto:eat@thebistrovi.com?${query.toString()}`;
   }
   return <>
     <a href="#main" className="skip-link">Skip to content</a>
@@ -123,7 +121,7 @@ function Bistro() {
       <section id="contact" className="section contact-section"><div className="container contact-layout"><div className="contact-intro"><p className="eyebrow">PLANNING AN EVENT?</p><h2>Let’s make it <em>special.</em></h2><p>Share the date, group size, and what you have in mind.</p></div><form className="contact-form" onSubmit={handleContactSubmit}><div className="contact-fields"><label className="contact-field">Name<input name="name" type="text" autoComplete="name" required /></label><label className="contact-field">Email<input name="email" type="email" autoComplete="email" required /></label><label className="contact-field">Phone (optional)<input name="phone" type="tel" autoComplete="tel" /></label></div><label className="contact-field">Event details<textarea name="message" rows={5} required /></label><div className="contact-form-footer"><p>Submitting opens your email app with your inquiry ready to send.</p><button className="button button-primary" type="submit">Send inquiry<ArrowUpRight size={17} /></button></div></form></div></section>
     </main>
     <footer><div className="container footer-main"><a href="#" aria-label="The Bistro VI home"><Logo footer /></a><div className="footer-brand"><h3>The Bistro VI</h3><p>Coffee and Eatery · St. Croix, U.S. Virgin Islands</p><span>A little coffee. A little island time.</span></div><div className="footer-links"><a href={ORDER_URL} target="_blank" rel="noopener noreferrer">Order Online<ArrowUpRight size={15} /></a><a href="tel:+13407722435">Call (340) 772-2435</a><a href={MAP_URL} target="_blank" rel="noopener noreferrer">Get Directions<ArrowUpRight size={15} /></a><div className="footer-social"><a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer" aria-label="The Bistro VI on Facebook"><Facebook size={16} /><span>Facebook</span></a><a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="The Bistro VI on Instagram"><Instagram size={16} /><span>Instagram</span></a></div></div></div><div className="container footer-bottom"><span>© 2026 The Bistro, Coffee and Eatery St. Croix. All rights reserved.</span><span>MADE FRESH. SERVED WITH LOVE.<Leaf size={12} /></span></div></footer>
-    <a className="one-tap-call" href="tel:+17576399586" aria-label="Call The Bistro VI at (340) 772-2435"><Phone size={20} /><span>Call</span></a>
+    <a className="one-tap-call" href="tel:+13407722435" aria-label="Call The Bistro VI at (340) 772-2435"><Phone size={20} /><span>Call</span></a>
     <Dialog open={selectedPhoto !== null} onOpenChange={open => { if (!open) setSelectedPhoto(null); }}><DialogContent className="gallery-dialog">{selectedPhoto && <><DialogTitle>{selectedPhoto.caption}</DialogTitle><DialogDescription>{selectedPhoto.description} · Sample photography</DialogDescription><img src={selectedPhoto.image} alt={selectedPhoto.description} /></>}</DialogContent></Dialog>
   </>;
 }
